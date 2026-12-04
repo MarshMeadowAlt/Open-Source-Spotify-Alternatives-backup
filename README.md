@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Open-Source-Spotify-Alternatives](https://github.com/MarshMeadow/Open-Source-Spotify-Alternatives)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🎵 Spotify Resources & Open-Source Alternatives
 
 A curated collection of official Spotify resources, open-source Spotify clients, music players, companion tools, and ReVanced resources.
